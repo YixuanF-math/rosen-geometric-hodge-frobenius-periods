@@ -15,7 +15,7 @@ $$
 =F^i\mathcal P^{\mathrm{dR}}.
 $$
 
-In other words, a de Rham period belongs to the $i$th Hodge filtration step precisely when its crystalline Frobenius evaluations have valuation at least $i$ at all but finitely many primes.
+In other words, a de Rham period belongs to the Hodge filtration step $F^i$ precisely when its crystalline Frobenius evaluations have valuation at least $i$ at all but finitely many primes.
 
 - **Mixed Tate motives.** Section 4 identifies the full mixed Tate group on each finite system and treats Kummer extensions and multiple zeta values.
 - **Pure Hodge motives.** The theorem applies to the compatible Betti and de Rham realizations of smooth projective cohomology, including Tate twists, tensor constructions and subquotients.
