@@ -11,7 +11,7 @@
 For every integer $i$, the statement is
 
 $$
-\operatorname{per}_{\mathcal R}^{-1}\left(F^i\mathcal R\right)
+\mathrm{per}_{\mathcal R}^{-1}\left(F^i\mathcal R\right)
 =F^i\mathcal P^{\mathrm{dR}}.
 $$
 
