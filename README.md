@@ -11,7 +11,7 @@
 For every integer $i$, the statement is
 
 $$
-\operatorname{per}_{\mathcal R}^{-1}\!\left(F^i\mathcal R\right)
+\operatorname{per}_{\mathcal R}^{-1}\left(F^i\mathcal R\right)
 =F^i\mathcal P^{\mathrm{dR}}.
 $$
 
@@ -24,11 +24,11 @@ In other words, a de Rham period belongs to the $i$th Hodge filtration step prec
 
 ## A consequence for non-Wieferich primes
 
-For a fixed integer $a$ with $|a|>1$, Fermat's little theorem gives a factor of $p$ in $a^{p-1}-1$ whenever $p$ does not divide $a$. How often is there a second factor? One consequence of the proposed argument is that the non-Wieferich primes have natural density one.
+For a fixed integer $a$ with $|a|\ge 2$, Fermat's little theorem gives a factor of $p$ in $a^{p-1}-1$ whenever $p$ does not divide $a$. How often is there a second factor? The opening corollary gives natural density one for non-Wieferich primes under the same hypotheses. Writing $\pi(x)$ for the number of primes up to $x$, this says
 
 $$
 \lim_{x\to\infty}
-\frac{\#\{p\le x : p\nmid a,\ p^2\nmid(a^{p-1}-1)\}}{\pi(x)}=1.
+\frac{\left|\lbrace p\le x : p\nmid a,\quad p^2\nmid(a^{p-1}-1)\rbrace\right|}{\pi(x)}=1.
 $$
 
 ## Further results
