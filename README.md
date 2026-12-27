@@ -4,6 +4,26 @@
 
 **[Read the paper (PDF, 108 pages)](Geometric-Hodge-Frobenius-Periods.pdf)** · [LaTeX source](main.tex) · [Download the source bundle](downloads/Geometric-Hodge-Frobenius-Periods-source.zip)
 
+## Main result
+
+**Theorem A** gives a proposed proof of [Rosen's strong sequential period conjecture](https://arxiv.org/abs/1805.01885) **for the category of geometric mixed Hodge realizations** with rational de Rham structure. In particular, it covers **mixed Tate motives** and **pure Hodge motives**.
+
+For every integer $i$, the statement is
+
+$$
+\operatorname{per}_{\mathcal R}^{-1}\!\left(F^i\mathcal R\right)
+=F^i\mathcal P^{\mathrm{dR}}.
+$$
+
+In other words, a de Rham period belongs to the $i$th Hodge filtration step precisely when its crystalline Frobenius evaluations have valuation at least $i$ at all but finitely many primes.
+
+- **Mixed Tate motives.** Section 4 identifies the full mixed Tate group on each finite system and treats Kummer extensions and multiple zeta values.
+- **Pure Hodge motives.** The theorem applies to the compatible Betti and de Rham realizations of smooth projective cohomology, including Tate twists, tensor constructions and subquotients.
+
+**Status.** This December 2026 manuscript relies on the comparison inputs listed in §1.4. The additional comparison arguments require independent verification. Section 3.4 explains the remaining question for the full category of Nori motives.
+
+## A consequence for non-Wieferich primes
+
 For a fixed integer $a$ with $|a|>1$, Fermat's little theorem gives a factor of $p$ in $a^{p-1}-1$ whenever $p$ does not divide $a$. How often is there a second factor? One consequence of the proposed argument is that the non-Wieferich primes have natural density one.
 
 $$
@@ -11,11 +31,8 @@ $$
 \frac{\#\{p\le x : p\nmid a,\ p^2\nmid(a^{p-1}-1)\}}{\pi(x)}=1.
 $$
 
-**Status.** This December 2026 research manuscript presents a proposed proof of [Rosen's strong sequential period conjecture](https://arxiv.org/abs/1805.01885) for geometric mixed Hodge realizations with rational de Rham structure. The results, including the density statement above, depend on the comparison inputs in §1.4. The additional comparison arguments require independent verification. Section 3.4 describes the remaining question for the full category of Nori motives.
+## Further results
 
-## Main results
-
-- **Theorem A** identifies the Hodge filtration with the filtration detected by crystalline Frobenius divisibility at almost all primes.
 - **Theorem B** gives the valuation of each fixed period function, outside a density-zero exceptional set, in terms of its lowest nonzero Hodge degree on the arithmetic component of Frobenius.
 - **Section 4** applies the component formula to Fermat quotients, Bernoulli residues, elliptic traces, finite multiple zeta values and Newton polygons.
 
