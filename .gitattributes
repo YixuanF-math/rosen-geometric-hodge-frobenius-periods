@@ -1,0 +1,6 @@
+*.tex -text
+*.py -text
+*.txt -text
+*.md text eol=lf
+*.pdf binary
+*.zip binary

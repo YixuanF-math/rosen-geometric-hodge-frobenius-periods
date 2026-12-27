@@ -1,0 +1,35 @@
+
+check_components.py
+Kummer lift and logarithm congruences: 1419
+Artin permutations in a noncommutative group: 576
+Newton polygons of cyclic weight permutations: 5913
+
+check_fixed.py
+Minimum exponent margins including the endpoints
+  precision 3/500
+  height 31/400
+  jets 11/100
+  base 99/250
+  ordinary 63/250
+  scalar 87/2000
+  density 169/1000
+  active 13/500
+  filter 99/250
+  cusp 1/5
+  pole 83/500
+108 terminal values, Taylor jets and residuals checked.
+
+check_identities.py
+Integer inversion matrices: 506 products passed.
+Jet identities and transverse total-degree checks passed.
+Exponent configurations checked: 36
+
+check_incidence.py
+Saturated incidence kernels: 45
+Cohomological degrees and Tate shifts: 2048
+
+check_joint_jets.py
+486 joint jet filtration ranks and all total-degree restrictions pass
+
+check_weights.py
+Weight lists 1940 prefix blocks 16710 including both signs, odd weights and mixed non-Tate types.
