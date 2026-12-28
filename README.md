@@ -32,6 +32,8 @@ $$
 
 When the group is connected, each nonzero finite period remains nonzero modulo $p$ on a density-one set of primes. Theorem B and the six consequences below share the [comparison hypotheses of §1.4](main.tex#L355-L393).
 
+The density results in this paper were inspired by Mao Sheng.
+
 ### Non-Wieferich primes
 
 For every fixed rational base $a$ other than $0$ and $\pm1$, the non-Wieferich primes have natural density one. We omit primes dividing the numerator or denominator of $a$. For an integer base with $|a|\ge 2$, the [opening corollary](main.tex#L162-L173) reads
